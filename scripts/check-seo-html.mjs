@@ -27,14 +27,7 @@ const h1Of = (html) => {
 
 const hasVideoGame = (html) => /"@type"\s*:\s*"VideoGame"/i.test(html);
 
-const ALLOWED_DORITOS = new Set([
-	"https://game.doritosscript.com/HerTreesFirstPuzzle.zip",
-	"https://game.doritosscript.com/puzzle-dream/index.html",
-	"https://game.doritosscript.com/HerTreesPuzzleDream.zip",
-	"https://game.doritosscript.com/her-trees-puzzle-house/index.html",
-	"https://game.doritosscript.com/HER.TREES.THE.PUZZLE.HOUSE.zip",
-	"https://game.doritosscript.com/trees-hate-you/index.html",
-]);
+const ALLOWED_DORITOS = new Set();
 
 const locales = [
 	{ home: "index.html", prefix: "", play: "" },
