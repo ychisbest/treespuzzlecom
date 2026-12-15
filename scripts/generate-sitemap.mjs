@@ -114,7 +114,6 @@ const standaloneUrls = [
 	"/contact/",
 	"/disclaimer/",
 	"/editorial-policy/",
-	"/links/",
 	"/privacy-policy/",
 	"/terms/",
 	"/trees-hate-you/",
